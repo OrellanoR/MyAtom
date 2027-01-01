@@ -11,3 +11,5 @@ An animation of hydrogen, built from a hand-drawn sketch.
 Space-time bends and polarizes between the proton and electron. This is not established physics.
 
 Sizes and forces are exaggerated so you can see them.
+
+© 2027 OrellanoR. Shared under [CC BY 4.0](LICENSE). Please credit "My Atom by OrellanoR" and link to this page.
